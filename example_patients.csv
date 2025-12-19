@@ -1,0 +1,7 @@
+age,sex,chest pain type,resting bp s,cholesterol,fasting blood sugar,resting ecg,max heart rate,exercise angina,oldpeak,ST slope
+45,1,2,130,237,0,0,170,0,0.0,1
+54,1,2,110,208,0,0,142,0,0.0,1
+60,1,4,100,248,0,0,125,0,1.0,2
+37,1,2,130,283,0,1,98,0,0.0,1
+48,0,4,138,214,0,0,108,1,1.5,2
+

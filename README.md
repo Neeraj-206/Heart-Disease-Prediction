@@ -127,7 +127,7 @@ The best model is selected based on F1-score, which balances precision and recal
 
 ## Important Notes
 
-⚠️ **Medical Disclaimer**: This project is for educational purposes only. The predictions made by this model should NOT be used as a substitute for professional medical advice, diagnosis, or treatment. Always consult with qualified healthcare professionals for medical decisions.
+**Medical Disclaimer**: This project is for educational purposes only. The predictions made by this model should NOT be used as a substitute for professional medical advice, diagnosis, or treatment. Always consult with qualified healthcare professionals for medical decisions.
 
 ## Future Improvements
 
